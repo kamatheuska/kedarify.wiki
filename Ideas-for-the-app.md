@@ -1,0 +1,9 @@
+- A repository of ideas 
+- A forum where people can develop ideas of a certain topic
+  - This might be complementary with the repository
+- A tool to share in an easy way content for the group
+- A tool to organize the meetings
+- A tool to propose themes for the next meeting
+- A voting tool in real-time for the themes in the meetup
+- A track system for the ones that want to participate in the conversation
+- A session view where similar to zoom, people can interact asking for a turn to speak and (optionally) take personal notes.
